@@ -1,0 +1,66 @@
+<style>
+.page-section:has(.sx-lead),.page-section:has(.sx-lead) .content-wrapper,.page-section:has(.sx-lead) .content,.sqs-block-code:has(.sx-lead),.sqs-block-code:has(.sx-lead) .sqs-block-content{padding:0!important;margin:0!important;min-height:0!important}
+.page-section:has(.sx-lead) .fluid-engine{display:block!important;grid-template-rows:none!important;row-gap:0!important}
+.page-section:has(.sx-lead) .fe-block{grid-area:auto!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;margin:0!important}
+.page-section:has(.sx-lead) .fe-block:not(:has(.sx-lead)){display:none!important}
+.sx-lead{position:relative;overflow:hidden;width:100vw;margin-left:calc(50% - 50vw);background:#d9eefb url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Sanrio-bg.png') 0 0/540px auto repeat;animation:sxPat 60s linear infinite;color:#231f20;padding:110px 8vw 120px;box-sizing:border-box;font-family:'Open Sans',Helvetica,Arial,sans-serif}
+.sx-lead *{box-sizing:border-box}
+.sx-lead:before{content:'';position:absolute;inset:0;background:radial-gradient(90% 70% at 50% 40%,rgba(255,255,255,.55),rgba(255,255,255,0) 75%);pointer-events:none}
+@keyframes sxPat{to{background-position:540px -720px}}
+.sx-lead .in{position:relative;z-index:1;max-width:1240px;margin:0 auto}
+.sx-lead .eye{font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#e4002b;margin:0 0 14px}
+.sx-lead h2{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(34px,4.4vw,68px);line-height:1.12;margin:0 0 26px;color:#231f20;text-wrap:balance}
+.sx-lead .intro{max-width:760px;font-weight:600;text-shadow:0 0 10px #fff,0 0 4px #fff;font-size:clamp(16px,1.35vw,20px);line-height:1.6;color:#231f20;margin:0 0 64px;text-wrap:pretty}
+.sx-lead .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.sx-lead .cd{background:#fff;border:2px solid #231f20;box-shadow:6px 6px 0 #231f20;border-radius:14px;padding:30px 26px 32px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.sx-lead .cd:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #231f20}
+.sx-lead .ph{margin:-30px -26px 24px;aspect-ratio:4/3;overflow:hidden;background:#f3d6de;border-bottom:2px solid #231f20}
+.sx-lead .ph img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.sx-lead .cd:hover .ph img{transform:scale(1.05)}
+.sx-lead .cd em{display:block;font-style:normal;font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:40px;line-height:1;color:#e4002b;margin-bottom:14px}
+.sx-lead .cd h3{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:22px;line-height:1.2;margin:0 0 14px;color:#231f20;text-wrap:balance}
+.sx-lead .cd p{font-size:15px;line-height:1.6;margin:0;color:#3a3536;text-wrap:pretty}
+.sx-lead .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.sx-lead .rv.on{opacity:1;transform:none}
+.sx-lead .grid .cd:nth-child(2){transition-delay:.12s}.sx-lead .grid .cd:nth-child(3){transition-delay:.24s}.sx-lead .grid .cd:nth-child(4){transition-delay:.36s}
+@media(max-width:1100px){.sx-lead .grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+ .sx-lead{padding:72px 6vw 80px}
+ .sx-lead .grid{grid-template-columns:1fr;gap:14px}
+ .sx-lead .intro{margin-bottom:40px}
+ .sx-lead .cd{padding:24px 20px 26px}
+ .sx-lead .ph{margin:-24px -20px 20px;aspect-ratio:16/10}
+ .sx-lead .cd em{font-size:34px;margin-bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){.sx-lead .rv{opacity:1;transform:none;transition:none}.sx-lead{animation:none}}
+@font-face{font-family:'Boldins';src:url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Boldins.ttf') format('truetype');font-display:swap}
+.sx-lead h2.rv{opacity:1;transform:none}
+.sx-lead h2 .w1,.sx-lead h2 .w2{display:inline;opacity:0;transition:opacity .7s}
+.sx-lead h2 .sx-w{font-family:'Boldins',cursive;font-weight:400;color:#e4002b;display:inline-block;font-size:1.45em;line-height:1;margin:0 .1em;transform:rotate(-10deg);letter-spacing:0;clip-path:inset(-40% 100% -40% -10%);transition:clip-path 1s .5s cubic-bezier(.6,.1,.3,1)}
+.sx-lead h2 .sx-w::first-letter{text-transform:uppercase}
+.sx-lead .top.on h2 .w1{opacity:1}
+.sx-lead .top.on h2 .sx-w{clip-path:inset(-40% -10% -40% -10%)}
+.sx-lead .top.on h2 .w2{opacity:1;transition-delay:1.4s}
+@media(prefers-reduced-motion:reduce){.sx-lead h2 .w1,.sx-lead h2 .w2{opacity:1;transition:none}.sx-lead h2 .sx-w{clip-path:none;transition:none}}
+.sx-lead .top{display:grid;grid-template-columns:minmax(160px,250px) 1fr;gap:44px;align-items:center;background:rgba(255,255,255,.72);border-radius:18px;padding:34px 44px 34px 34px;margin:0 0 56px;backdrop-filter:blur(2px)}
+.sx-lead .cc{width:100%!important;height:auto!important;max-width:none!important;display:block;animation:sxCc 3.2s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sxCc{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(-2deg)}}
+.sx-lead .top .intro{margin:0;text-shadow:none}
+.sx-lead .top h2{margin-bottom:20px}
+.sx-lead .cd{position:relative}
+.sx-lead .ic{position:absolute;top:22px;right:22px;width:52px!important;height:52px!important;max-width:none!important;object-fit:contain;display:block}
+
+@media(max-width:640px){.sx-lead .top{grid-template-columns:1fr;gap:18px;padding:24px 22px 26px;margin-bottom:36px}.sx-lead .cc{width:130px!important;margin:0 auto}.sx-lead .ic{width:44px!important;height:44px!important;top:18px;right:18px}}
+@media(prefers-reduced-motion:reduce){.sx-lead .cc{animation:none}}
+</style>
+<section class="sx-lead"><div class="in">
+ <div class="top rv"><img class="cc" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Chococat-stand.png" alt="Chococat" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><div>
+ <p class="eye">How I lead</p>
+ <h2><span class="w1">Make the brand</span> <span class="sx-w">bigger</span> <span class="w2">than the brief.</span></h2>
+ <p class="intro">Sanrio is growing across entertainment, consumer products, digital, retail and new kinds of storytelling, all at once. Growth like that breaks brands without a strong creative center. I've spent twenty years being that center between licensors, retailers, factories and the teams in between.</p>
+ </div></div>
+ <div class="grid"><div class="cd rv"><div class="ph"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/lead-01.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div><img class="ic" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/icon-set-13.png" alt="" onerror="this.remove()"><em>01</em><h3>Protect the characters.</h3><p>I've worked on the licensee side of the approval table for twenty years. I know what makes a style guide get used and what makes it get ignored. On-model art, clean approvals and guides that licensees can actually execute.</p></div><div class="cd rv"><div class="ph"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/lead-02.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div><img class="ic" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/icon-set-52.png" alt="" onerror="this.remove()"><em>02</em><h3>One story across every team.</h3><p>Licensing, retail, marketing, ecom, content and Tokyo pulling in one direction. Seasonal calendars, campaign platforms and drop systems every partner can plug into, so a Target capsule, a designer collab and a creator push all feel like one Sanrio.</p></div><div class="cd rv"><div class="ph"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/lead-03.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div><img class="ic" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/icon-set-49.png" alt="" onerror="this.remove()"><em>03</em><h3>Lead the team, not just the work.</h3><p>I've directed teams of 10+ designers, art directors, copywriters and producers, plus outside agencies and factories. I set the review rhythm, raise the craft, and bring leadership decisions, not problems.</p></div><div class="cd rv"><div class="ph"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/lead-04.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div><img class="ic" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/icon-set-28.png" alt="" onerror="this.remove()"><em>04</em><h3>Every big idea comes with a business case.</h3><p>Collabs, new categories, scents, flavors, smart toys. Each one comes with the retailer, the price point and the sell-through story, because I've had to sell ideas to buyers at Costco, Walmart and Sam's Club.</p></div></div>
+</div></section>
+<script>
+(function(){var r=document.querySelector('.sx-lead');if(!r)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.15});r.querySelectorAll('.rv').forEach(function(e){io.observe(e);});})();
+</script>

@@ -1,0 +1,75 @@
+<style>
+.page-section:has(.sx-proof),.page-section:has(.sx-proof) .content-wrapper,.page-section:has(.sx-proof) .content,.sqs-block-code:has(.sx-proof),.sqs-block-code:has(.sx-proof) .sqs-block-content{padding:0!important;margin:0!important;min-height:0!important}
+.page-section:has(.sx-proof) .fluid-engine{display:block!important;grid-template-rows:none!important;row-gap:0!important}
+.page-section:has(.sx-proof) .fe-block{grid-area:auto!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;margin:0!important}
+.page-section:has(.sx-proof) .fe-block:not(:has(.sx-proof)){display:none!important}
+.sx-proof{width:100vw;margin-left:calc(50% - 50vw);background:#000;color:#fff;padding:96px 8vw 104px;box-sizing:border-box;font-family:'Open Sans',Helvetica,Arial,sans-serif}
+.sx-proof *{box-sizing:border-box}
+.sx-proof{position:relative;overflow:hidden}
+.sx-proof .stk{position:absolute;z-index:3;pointer-events:none;height:auto!important;max-width:none!important;opacity:0;transform:translateY(-110vh) rotate(calc(var(--r) * -3));filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 10px 14px rgba(0,0,0,.55))}
+.sx-proof.drop .stk{animation:sxDrop 1.1s cubic-bezier(.3,1.35,.5,1) forwards}
+@keyframes sxDrop{0%{opacity:1;transform:translateY(-110vh) rotate(calc(var(--r) * -3))}70%{transform:translateY(8px) rotate(calc(var(--r) * 1.2))}100%{opacity:1;transform:translateY(0) rotate(var(--r))}}
+.sx-proof .s1{width:130px!important;top:5%;right:7%;--r:12deg;animation-delay:.05s!important}
+.sx-proof .s2{width:84px!important;top:17%;right:24%;--r:-9deg;animation-delay:.35s!important}
+.sx-proof .s3{width:92px!important;top:46%;right:4%;--r:-14deg;animation-delay:.65s!important}
+.sx-proof .s4{width:112px!important;bottom:2.5%;left:3%;--r:-8deg;animation-delay:.95s!important}
+.sx-proof .s5{width:72px!important;bottom:3%;right:14%;--r:16deg;animation-delay:1.25s!important}
+.sx-proof .eye{font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#ff3b4e;margin:0 0 14px}
+.sx-proof h2{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(32px,3.6vw,56px);line-height:1.15;margin:0 0 56px;color:#fff;text-wrap:balance}
+.sx-proof .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.25)}
+.sx-proof .st{padding:28px 22px 6px 0;border-right:1px solid rgba(255,255,255,.12);margin-right:22px}
+.sx-proof .st:last-child{border-right:0;margin-right:0}
+.sx-proof .st b{display:block;font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(36px,3.6vw,58px);line-height:1;color:#fff;white-space:nowrap}
+.sx-proof .st span{display:block;margin-top:12px;font-size:14px;line-height:1.45;color:rgba(255,255,255,.72);text-wrap:pretty}
+.sx-proof h3{font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.6);margin:72px 0 8px}
+.sx-proof .logos{display:grid;grid-template-columns:repeat(9,1fr);gap:4px 16px;align-items:center;border-top:1px solid rgba(255,255,255,.25);padding-top:10px}
+.sx-proof .logos img{width:100%!important;max-width:150px!important;height:auto!important;aspect-ratio:2/1;object-fit:cover;margin:0 auto;display:block;filter:brightness(0) invert(1);opacity:.8;transition:opacity .3s,transform .3s}
+.sx-proof .logos img:hover{opacity:1;transform:scale(1.06)}
+.sx-proof .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.sx-proof .rv.on{opacity:1;transform:none}
+@media(max-width:900px){
+ .sx-proof{padding:64px 6vw 72px}
+ .sx-proof h2{margin-bottom:36px}
+ .sx-proof .stats{grid-template-columns:1fr 1fr}
+ .sx-proof .st{border-right:0;margin-right:0;padding:22px 14px 18px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+ .sx-proof .st:nth-last-child(-n+2){border-bottom:0}
+ .sx-proof .st b{font-size:clamp(32px,9vw,46px)}
+ .sx-proof .st span{font-size:13px}
+ .sx-proof h3{margin-top:48px}
+ .sx-proof .logos{grid-template-columns:repeat(3,1fr);gap:0 18px}
+ .sx-proof .s1{width:78px!important;top:2.2%;right:5%}
+ .sx-proof .s2,.sx-proof .s5{display:none}
+ .sx-proof .s3{width:52px!important;top:50.5%;right:4%}
+ .sx-proof .s4{width:70px!important;bottom:1.2%;left:auto;right:6%}
+}
+@media(prefers-reduced-motion:reduce){.sx-proof .rv{opacity:1;transform:none;transition:none}.sx-proof .stk{animation:none!important;opacity:1;transform:rotate(var(--r))}}
+@font-face{font-family:'Boldins';src:url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Boldins.ttf') format('truetype');font-display:swap}
+.sx-proof h2.rv{opacity:1;transform:none}
+.sx-proof h2 .w1,.sx-proof h2 .w2{display:inline-block;opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.sx-proof h2 .sx-w{font-family:'Boldins',cursive;font-weight:400;color:#ffc83d;display:inline-block;font-size:1.45em;line-height:1;margin:0 .1em;transform:rotate(-10deg);letter-spacing:0;clip-path:inset(-40% 100% -40% -10%);transition:clip-path 1s .5s cubic-bezier(.6,.1,.3,1)}
+.sx-proof h2 .sx-w::first-letter{text-transform:uppercase}
+.sx-proof h2.on .w1{opacity:1;transform:none}
+.sx-proof h2.on .sx-w{clip-path:inset(-40% -10% -40% -10%)}
+.sx-proof h2.on .w2{opacity:1;transform:none;transition-delay:1.4s}
+@media(prefers-reduced-motion:reduce){.sx-proof h2 .w1,.sx-proof h2 .w2{opacity:1;transform:none;transition:none}.sx-proof h2 .sx-w{clip-path:none;transition:none}}
+</style>
+<section class="sx-proof">
+ <img class="stk s1" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-10-kuromi.png" alt="" aria-hidden="true" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="stk s2" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-07-chococat.png" alt="" aria-hidden="true" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="stk s3" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-02-hello-kitty.png" alt="" aria-hidden="true" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="stk s4" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-03-pompompurin.png" alt="" aria-hidden="true" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="stk s5" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-12-keroppi.png" alt="" aria-hidden="true" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}">
+ <p class="eye rv">The proof</p>
+ <h2 class="rv"><span class="w1">Twenty years.</span> <span class="sx-w">real</span> <span class="w2">numbers.</span></h2>
+ <div class="stats rv"><div class="st"><b data-n="9.1" data-pre="$" data-suf="M">$9.1M</b><span>Starbucks licensed program at Costco and Walmart</span></div><div class="st"><b data-n="7" data-pre="$" data-suf="M">$7M</b><span>iPACK at Costco in 6 months, co-built and launched</span></div><div class="st"><b data-n="5" data-pre="$" data-suf="M">$5M</b><span>Re(Frame) AI smart glasses at Walmart in 6 months</span></div><div class="st"><b data-n="4" data-pre="$" data-suf="M/yr">$4M/yr</b><span>Member's Mark family swim at Sam's Club</span></div></div>
+ <h3 class="rv">Licensing and brand partners</h3>
+ <div class="logos rv"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/ANGRYBIRDS.png" alt="Angry Birds" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_Starbucks.webp" alt="Starbucks" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Nestle.png" alt="Nestlé" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Levis.png" alt="Levi's" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Coors%20Light.png" alt="Coors Light" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Starwars.webp" alt="Star Wars" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/RSVLTS.png" alt="RSVLTS" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@75e7027/reframe.png" alt="Re(Frame)" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/DISNEY.png" alt="Disney" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div>
+ <h3 class="rv">Retail partners</h3>
+ <div class="logos r rv"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_Walmart.webp" alt="Walmart" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_costco.webp" alt="Costco" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_Target.webp" alt="Target" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_Zumiez.webp" alt="Zumiez" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_tillys.webp" alt="Tilly's" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_bootbarn.webp" alt="Boot Barn" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_hottopic.webp" alt="Hot Topic" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_Nordstrom.webp" alt="Nordstrom" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logos_patagona.webp" alt="Patagonia" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div>
+</section>
+<script>
+(function(){
+ var root=document.querySelector('.sx-proof');if(!root)return;
+ function count(el){var n=parseFloat(el.dataset.n),pre=el.dataset.pre||'',suf=el.dataset.suf||'',dec=(el.dataset.n.split('.')[1]||'').length,t0=null;
+  function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),e=1-Math.pow(1-p,3);el.textContent=pre+(n*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');x.target.querySelectorAll('b[data-n]').forEach(count);io.unobserve(x.target);}});},{threshold:.2});
+ root.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+ var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting){root.classList.add('drop');io2.disconnect();}},{threshold:.25});io2.observe(root);
+})();
+</script>
