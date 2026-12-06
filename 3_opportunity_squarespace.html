@@ -1,0 +1,181 @@
+<style>
+.page-section:has(.sx-opp),.page-section:has(.sx-opp) .content-wrapper,.page-section:has(.sx-opp) .content,.sqs-block-code:has(.sx-opp),.sqs-block-code:has(.sx-opp) .sqs-block-content{padding:0!important;margin:0!important;min-height:0!important}
+.page-section:has(.sx-opp) .fluid-engine{display:block!important;grid-template-rows:none!important;row-gap:0!important}
+.page-section:has(.sx-opp) .fe-block{grid-area:auto!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;margin:0!important}
+.page-section:has(.sx-opp) .fe-block:not(:has(.sx-opp)){display:none!important}
+.sx-opp{position:relative;width:100vw;margin-left:calc(50% - 50vw);background:repeating-linear-gradient(45deg,#ffffff 0 64px,#f4f4f4 64px 120px);background-size:170px 170px;animation:sxStripe 18s linear infinite;color:#231f20;padding:110px 8vw 100px;box-sizing:border-box;font-family:'Open Sans',Helvetica,Arial,sans-serif;overflow:hidden}
+.sx-opp *{box-sizing:border-box}
+@keyframes sxStripe{to{background-position:170px 0}}
+.sx-opp .in{max-width:1240px;margin:0 auto}
+.sx-opp .eye{font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#e4002b;margin:0 0 14px}
+.sx-opp h2{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(36px,4.8vw,76px);line-height:1.12;margin:0 0 26px;color:#231f20}
+.sx-opp .lead{max-width:780px;font-size:clamp(17px,1.4vw,21px);line-height:1.6;margin:0 0 64px;text-wrap:pretty}
+.sx-opp .share{position:relative;margin:0;background:#fff;color:#231f20;border:2px solid #231f20;box-shadow:6px 6px 0 #231f20;border-radius:18px;padding:44px 44px 40px}
+.sx-opp .share h3{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(26px,2.6vw,40px);line-height:1.1;margin:0 0 8px;color:#231f20;text-wrap:balance;padding-right:90px}
+.sx-opp .share .sub{font-size:15px;line-height:1.55;text-wrap:pretty;color:#4a4445;margin:0 0 30px;max-width:720px}
+.sx-opp .tag{display:inline-block;transition:background .5s;background:#e4002b;color:#fff;font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:6px;margin:0 0 12px;position:relative}
+.sx-opp .tag:after{content:'';position:absolute;left:14px;bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#e4002b;transition:border-color .5s}
+.sx-opp .share.dr .tag{background:#1fa34a}
+.sx-opp .share.dr .tag:after{border-top-color:#1fa34a}
+.sx-opp .tag .pv{display:inline-block;min-width:2.2em}
+.sx-opp .share.dr .tag .pv{animation:sxPop .4s 1.4s cubic-bezier(.3,1.8,.5,1)}
+@keyframes sxPop{50%{transform:scale(1.35)}}
+.sx-opp .mk{display:flex;gap:3px;height:96px}
+.sx-opp .sg{position:relative;flex:0 0 0;width:0;transition:flex-basis 1.4s cubic-bezier(.2,.7,.2,1);background:var(--c,#eee);border-radius:6px;display:flex;align-items:center;justify-content:center;overflow:visible}
+.sx-opp .share.on .sg{flex-basis:calc(var(--w) - 3px)}
+.sx-opp .sg.sanrio{background:#e4002b;box-shadow:0 0 0 3px rgba(228,0,43,.25)}
+.sx-opp .sg.other{background:repeating-linear-gradient(135deg,#f1f1f1 0 8px,#e8e8e8 8px 16px)}
+.sx-opp .sg .lg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:14px 10%;overflow:hidden}
+.sx-opp .sg img{max-width:100%!important;max-height:46px!important;width:auto!important;height:auto!important;opacity:.78;display:block;filter:brightness(0)}
+.sx-opp .sg.mattel img,.sx-opp .sg.disney img{max-height:58px!important}
+.sx-opp .sg em{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6b6465;text-align:center;line-height:1.3}
+.sx-opp .sg .pc{position:absolute;top:calc(100% + 10px);left:0;right:0;text-align:center;font:600 13px/1 'Open Sans',sans-serif;color:#6b6465;white-space:nowrap}
+.sx-opp .sg.sanrio .pc{color:#e4002b;left:-2px;right:auto;text-align:left}
+.sx-opp .share .mk{margin-bottom:34px}
+.sx-opp .tag img{height:15px!important;width:auto!important;display:inline-block!important;vertical-align:-3px;margin-right:6px}
+.sx-opp .hr{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 12px}
+.sx-opp .hr .tag{margin:0}
+.sx-opp .tg{display:flex;align-items:center;gap:12px;margin:0 0 4px auto;background:none;border:0;padding:0;cursor:pointer;font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9a9293}
+.sx-opp .tg .sw{position:relative;width:64px;height:34px;border-radius:20px;background:#d9d4d5;transition:background .4s;flex:0 0 auto;border:2px solid #231f20}
+.sx-opp .tg .sw i{position:absolute;top:2px;left:2px;border:2px solid #231f20;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .4s cubic-bezier(.3,1.4,.5,1)}
+.sx-opp .tg .tl{color:#231f20}
+.sx-opp .share.dr .tg .tl{color:#9a9293}
+.sx-opp .share.dr .tg .tr{color:#231f20}
+.sx-opp .share.dr .tg .sw{background:#1fa34a}
+.sx-opp .share.dr .tg .sw i{transform:translateX(30px)}
+.sx-opp .tg:focus-visible{outline:2px solid #231f20;outline-offset:6px;border-radius:6px}
+.sx-opp .stage{position:relative}
+.sx-opp .dream{position:absolute;left:0;right:0;top:0;height:96px;pointer-events:none}
+.sx-opp .dream .wb{position:absolute;inset:0;background:#fff6d6;border:2px solid #231f20;border-radius:8px;transform:scaleX(0);transform-origin:left center;transition:transform .8s cubic-bezier(.7,0,.2,1)}
+.sx-opp .dream .dc{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 14px}
+.sx-opp .dream .side{display:flex;align-items:center;gap:6px;flex:1 1 0;min-width:0}
+.sx-opp .dream .side.l{justify-content:flex-end}
+.sx-opp .dream .dl{height:62px!important;width:auto!important;max-width:none!important;flex:0 0 auto;opacity:0;transform:scale(.6);transition:opacity .5s .7s,transform .6s .7s cubic-bezier(.3,1.5,.5,1)}
+.sx-opp .dream .hd{height:62px!important;width:auto!important;max-width:none!important;flex:0 1 auto;min-width:0;object-fit:contain;opacity:0;transform:scale(0) rotate(-20deg);transition:opacity .3s,transform .5s cubic-bezier(.3,1.6,.5,1)}
+.sx-opp .share.dr .dream .wb{transform:scaleX(1)}
+.sx-opp .share.dr .dream .dl{opacity:1;transform:none}
+.sx-opp .share.dr .dream .hd{opacity:1;transform:none;transition-delay:var(--d)}
+.sx-opp .share.dr .dream .hd:nth-child(odd){animation:sxBob 2.4s ease-in-out infinite;animation-delay:calc(var(--d) + .6s)}
+.sx-opp .share.dr .dream .hd:nth-child(even){animation:sxBob 2.4s ease-in-out infinite reverse;animation-delay:calc(var(--d) + .6s)}
+@keyframes sxBob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.sx-opp .share.dr .mk .lg,.sx-opp .share.dr .pc{opacity:0;transition:opacity .3s}
+.sx-opp .share.dr .sg.sanrio{box-shadow:none}
+.sx-opp .cap{margin:6px 0 0;font:600 15px/1.4 'Open Sans',sans-serif;color:#e4002b;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.sx-opp .share.dr .cap{opacity:1;transform:none;transition-delay:2.6s}
+.sx-opp .rows{display:none}
+@media(max-width:900px){
+ .sx-opp .mk{display:none}
+ .sx-opp .hr{flex-direction:column;align-items:flex-start;gap:14px}
+ .sx-opp .hr .tag{margin:0 0 10px}
+ .sx-opp .rows{display:grid;gap:12px}
+ .sx-opp .rw{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:12px}
+ .sx-opp .rl{height:34px;display:flex;align-items:center}
+ .sx-opp .rl img{filter:brightness(0);opacity:.78;max-height:30px!important;max-width:96px!important;width:auto!important;height:auto!important}
+ .sx-opp .rw.mattel .rl img,.sx-opp .rw.disney .rl img{max-height:34px!important}
+ .sx-opp .rl em{font-style:normal;font:600 12px/1.2 'Open Sans',sans-serif;color:#231f20}
+ .sx-opp .rw.sanrio .rl em{color:#e4002b;font-size:15px}
+ .sx-opp .rt{height:16px;background:#f3f1f1;border-radius:8px;overflow:hidden}
+ .sx-opp .rt i{display:block;height:100%;width:0;background:var(--c,#ddd);border-radius:8px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+ .sx-opp .share.on .rt i{width:var(--w)}
+ .sx-opp .rw.sanrio .rt i{background:#e4002b}
+ .sx-opp .rw span{font:600 13px/1 'Open Sans',sans-serif;color:#4a4445;text-align:right}
+ .sx-opp .rw.sanrio span{color:#e4002b}
+ .sx-opp .tg{margin:0 0 18px 0;gap:10px;font-size:11px}
+ .sx-opp .hr{margin:0}
+ .sx-opp .dream{height:100%}
+ .sx-opp .dream .dc{flex-wrap:wrap;align-content:center;gap:8px 6px;padding:16px}
+ .sx-opp .dream .dl{order:-1;flex-basis:100%;height:auto!important;width:62%!important;max-width:62%!important;margin:0 19% 8px}
+ .sx-opp .dream .side{flex:0 0 100%;justify-content:center!important;gap:4px}
+ .sx-opp .dream .hd{height:44px!important}
+ .sx-opp .share.dr .rows{opacity:0;transition:opacity .3s}
+}
+.sx-opp .src{margin:56px 0 0;font-size:12px;line-height:1.6;color:#7a7273;max-width:900px}
+.sx-opp .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.sx-opp .rv.on{opacity:1;transform:none}
+@media(max-width:900px){
+ .sx-opp{padding:72px 6vw 72px}
+ .sx-opp .lead{margin-bottom:40px}
+ .sx-opp .share{margin-top:56px;padding:30px 22px 28px}
+}
+@media(prefers-reduced-motion:reduce){.sx-opp .share.dr .dream .hd{animation:none!important}.sx-opp{animation:none}.sx-opp .rv{opacity:1;transform:none;transition:none}.sx-opp .sg,.sx-opp .rt i{transition:none}}
+@font-face{font-family:'Boldins';src:url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Boldins.ttf') format('truetype');font-display:swap}
+.sx-opp h2.rv{opacity:1;transform:none}
+.sx-opp h2 .w1,.sx-opp h2 .w2{display:inline;opacity:0;transition:opacity .7s}
+.sx-opp h2 .sx-w{font-family:'Boldins',cursive;font-weight:400;color:#e4002b;display:inline-block;font-size:1.45em;line-height:1;margin:0 .1em;transform:rotate(-10deg);letter-spacing:0;clip-path:inset(-40% 100% -40% -10%);transition:clip-path 1s .5s cubic-bezier(.6,.1,.3,1)}
+.sx-opp h2 .sx-w::first-letter{text-transform:uppercase}
+.sx-opp .top.on h2 .w1{opacity:1}
+.sx-opp .top.on h2 .sx-w{clip-path:inset(-40% -10% -40% -10%)}
+.sx-opp .top.on h2 .w2{opacity:1;transition-delay:1.4s}
+@media(prefers-reduced-motion:reduce){.sx-opp h2 .w1,.sx-opp h2 .w2{opacity:1;transition:none}.sx-opp h2 .sx-w{clip-path:none;transition:none}}
+.sx-opp .top{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:44px;align-items:center;background:rgba(255,255,255,.85);border-radius:18px;padding:30px 44px 30px 30px;margin:0 0 56px}
+.sx-opp .kp{width:100%!important;height:auto!important;max-width:none!important;display:block;animation:sxKp 3.4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sxKp{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(1.5deg)}}
+.sx-opp .top .lead{margin:0;max-width:none}
+.sx-opp .top h2{margin-bottom:18px;font-size:clamp(34px,3.8vw,60px);white-space:nowrap}
+.sx-opp .pic{position:absolute;top:22px;right:22px;width:64px;height:64px;padding:0;border:0;background:none;cursor:pointer;animation:sxNudge 4s ease-in-out 3s infinite}
+.sx-opp .pic img{width:100%!important;height:100%!important;max-width:none!important;object-fit:contain;display:block;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.sx-opp .pic:hover img{transform:scale(1.12) rotate(-6deg)}
+.sx-opp .pic:focus-visible{outline:2px solid #231f20;outline-offset:4px;border-radius:14px}
+.sx-opp .pic b{position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#231f20;color:#fff;font:600 12px/1 'Open Sans',sans-serif;letter-spacing:.06em;padding:8px 10px;border-radius:8px;opacity:0;transition:opacity .3s;pointer-events:none}
+.sx-opp .pic b:after{content:'';position:absolute;left:100%;top:50%;transform:translateY(-50%);border:6px solid transparent;border-right:0;border-left-color:#231f20}
+.sx-opp .share.on .pic b{animation:sxTip 6s 2s both}
+.sx-opp .pic:hover b{opacity:1;animation:none}
+
+.sx-opp .note{display:none}
+.sx-pop{font-family:'Open Sans',Helvetica,Arial,sans-serif}.sx-pop *{box-sizing:border-box}
+@keyframes sxTip{0%,8%{opacity:0}14%,70%{opacity:1}80%,100%{opacity:0}}
+@keyframes sxNudge{0%,86%,100%{transform:none}89%{transform:rotate(-10deg) scale(1.06)}92%{transform:rotate(8deg) scale(1.06)}95%{transform:rotate(-4deg)}}
+.sx-pop .note{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(35,31,32,.45);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.sx-pop .note.op{opacity:1;visibility:visible;transition:opacity .3s}
+.sx-pop .nc{position:relative;max-width:560px;width:100%;background:#fff;border:2px solid #231f20;box-shadow:8px 8px 0 #231f20;border-radius:18px;padding:34px 34px 30px;transform:translateY(20px) scale(.94);transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.sx-pop .note.op .nc{transform:none}
+.sx-pop .nc .hi{font-family:'Boldins',cursive;font-size:52px;line-height:1;color:#e4002b;display:inline-block;transform:rotate(-10deg);margin:0 0 18px -4px}
+.sx-pop .nc p{font-size:17px;line-height:1.65;color:#231f20;margin:0 0 14px;text-wrap:pretty}
+.sx-pop .nc .sig{font:800 16px/1 'Poppins',Helvetica,Arial,sans-serif;letter-spacing:-.01em;margin:22px 0 0}
+.sx-pop .nc .x{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:2px solid #231f20;background:#fff6d6;font:800 18px/1 'Poppins',sans-serif;color:#231f20;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.sx-pop .nc .x:hover{background:#ffc83d}
+.sx-pop .nc .ck{position:absolute;right:-18px;bottom:-26px;width:110px!important;height:auto!important;max-width:none!important;transform:rotate(8deg);filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)}
+@media(max-width:900px){.sx-pop .nc{padding:28px 22px 26px}.sx-pop .nc .hi{font-size:44px}.sx-pop .nc p{font-size:16px}.sx-pop .nc .ck{width:84px!important;right:-8px;bottom:-22px}.sx-opp .pic b{display:none}}
+@media(prefers-reduced-motion:reduce){.sx-opp .pic{animation:none}.sx-pop .nc{transition:none}}
+.sx-opp .disney{--c:#dcebf8}.sx-opp .nbcu{--c:#e8e2f6}.sx-opp .hasbro{--c:#fde3e7}.sx-opp .pokemon{--c:#fff2c2}.sx-opp .wbd{--c:#ddf1e5}.sx-opp .mattel{--c:#ffe4d1}.sx-opp .rw.other{--c:#e8e8e8}
+@media(max-width:900px){.sx-opp .top h2{white-space:normal;font-size:clamp(30px,8vw,44px)}.sx-opp .top{grid-template-columns:1fr;gap:16px;padding:22px 20px 24px;margin-bottom:36px}.sx-opp .kp{width:170px!important;margin:0 auto}.sx-opp .pic{width:48px;height:48px;top:16px;right:16px}.sx-opp .share h3{padding-right:56px}}
+@media(prefers-reduced-motion:reduce){.sx-opp .kp{animation:none}}
+</style>
+<section class="sx-opp"><div class="in">
+ <div class="top rv"><img class="kp" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/KITTY-POD.png" alt="Hello Kitty at her desk" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><div>
+ <p class="eye">The North America opportunity</p>
+ <h2><span class="w1">The</span> <span class="sx-w">biggest</span> <span class="w2">stage on earth.</span></h2>
+ <p class="lead">Sanrio characters are already loved in every aisle. Here is the fun part. By my rough math, they hold about 2% of US and Canada character retail, and every point is worth roughly a billion dollars at retail. That is not a gap. That is runway.</p>
+ </div></div>
+ <div class="share rv">
+  <button class="pic" type="button" aria-haspopup="dialog" aria-label="A quick note from Jonathan"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/CLOUD%20ICON%20CLEAN.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><b>A quick note from me</b></button>
+  <h3>Who owns the shelf (for now).</h3>
+  <p class="sub">About $94B a year of character and entertainment retail in the US and Canada, and my rough read of who holds it. Pokémon added $3.7B in a single year, so big jumps happen. Flip the switch to see what I am working toward.</p>
+  <div class="hr"><div class="tag"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/sanrio-logo-white.png" alt="Sanrio" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"> <span class="tt">today, about</span> <span class="pv">2%</span></div><button class="tg" type="button" aria-pressed="false"><span class="tl">Today</span><span class="sw"><i></i></span><span class="tr">What it could be</span></button></div>
+  <div class="stage">
+  <div class="mk"><div class="sg sanrio" style="--w:2%"><div class="lg"></div><span class="pc">~2%</span></div><div class="sg disney" style="--w:39%"><div class="lg"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-disney-white.png" alt="Disney" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><span class="pc">~39%</span></div><div class="sg nbcu" style="--w:12%"><div class="lg"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-nbcu-white.png" alt="NBCUniversal" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><span class="pc">~12%</span></div><div class="sg hasbro" style="--w:11%"><div class="lg"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-hasbro-white.png" alt="Hasbro" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><span class="pc">~11%</span></div><div class="sg pokemon" style="--w:10%"><div class="lg"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-pokemon-white.png" alt="Pokémon" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><span class="pc">~10%</span></div><div class="sg wbd" style="--w:10%"><div class="lg"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-wbd-white.png" alt="Warner Bros. Discovery" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><span class="pc">~10%</span></div><div class="sg mattel" style="--w:6%"><div class="lg"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-mattel-white.png" alt="Mattel" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><span class="pc">~6%</span></div><div class="sg other" style="--w:10%"><div class="lg"><em>Everyone else</em></div><span class="pc">~10%</span></div></div>
+  <div class="rows"><div class="rw sanrio"><div class="rl"><em>Sanrio</em></div><div class="rt"><i style="--w:5.1%"></i></div><span>~2%</span></div><div class="rw disney"><div class="rl"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-disney-white.png" alt="Disney" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><div class="rt"><i style="--w:100.0%"></i></div><span>~39%</span></div><div class="rw nbcu"><div class="rl"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-nbcu-white.png" alt="NBCUniversal" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><div class="rt"><i style="--w:30.8%"></i></div><span>~12%</span></div><div class="rw hasbro"><div class="rl"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-hasbro-white.png" alt="Hasbro" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><div class="rt"><i style="--w:28.2%"></i></div><span>~11%</span></div><div class="rw pokemon"><div class="rl"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-pokemon-white.png" alt="Pokémon" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><div class="rt"><i style="--w:25.6%"></i></div><span>~10%</span></div><div class="rw wbd"><div class="rl"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-wbd-white.png" alt="Warner Bros. Discovery" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><div class="rt"><i style="--w:25.6%"></i></div><span>~10%</span></div><div class="rw mattel"><div class="rl"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/logo-mattel-white.png" alt="Mattel" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><div class="rt"><i style="--w:15.4%"></i></div><span>~6%</span></div><div class="rw other"><div class="rl"><em>Everyone else</em></div><div class="rt"><i style="--w:25.6%"></i></div><span>~10%</span></div></div>
+  <div class="dream" aria-hidden="true"><div class="wb"></div><div class="dc"><div class="side l"><img class="hd" style="--d:2.50s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-08-kiki.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:2.18s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-05-tuxedo-sam.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:1.86s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-12-keroppi.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:1.54s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-03-pompompurin.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:1.22s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-02-hello-kitty.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:0.90s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-07-chococat.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div><img class="dl" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/sanrio-logo-blue.png" alt="Sanrio" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><div class="side r"><img class="hd" style="--d:1.06s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-10-kuromi.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:1.38s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-11-my-melody.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:1.70s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-06-pochacco.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:2.02s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-01-badtz-maru.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:2.34s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-04-hangyodon.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img class="hd" style="--d:2.66s" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-09-lala.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"></div></div></div>
+  </div>
+  <p class="cap">A shelf full of friends. Let's go take a few more points.</p>
+ </div>
+ <p class="src rv">Sources: Licensing International, 2026 Global Licensing Industry Study. Sanrio FY3/2026 results. License Global, Top Global Licensors 2026. Share figures are my own rough estimates, based on reported global licensed retail sales, the US and Canada share of licensing, and Sanrio's reported North America net sales.</p>
+ <div class="note" role="dialog" aria-modal="true" aria-label="A quick note from Jonathan"><div class="nc">
+  <button class="x" type="button" aria-label="Close">&#10005;</button>
+  <span class="hi">Hey!</span>
+  <p>Quick note on this one. You know these numbers better than I do. The point isn't the 2%. It's that Pokémon added $3.7B in a single year. Big jumps happen.</p>
+  <p>Sanrio already has the characters, the fans and the retail doors. What North America needs is one story, told big, everywhere at once. That's the job I want, and I'd be very good at it.</p>
+  <p class="sig">Jonathan</p>
+  <img class="ck" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-07-chococat.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}">
+ </div></div>
+</div></section>
+<script>
+(function(){var r=document.querySelector('.sx-opp');if(!r)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.2});r.querySelectorAll('.rv').forEach(function(e){io.observe(e);});var raf,sh=r.querySelector('.share'),b=r.querySelector('.tg');if(b)b.addEventListener('click',function(){var on=sh.classList.toggle('dr');b.setAttribute('aria-pressed',on);var tt=sh.querySelector('.tt'),pv=sh.querySelector('.pv');cancelAnimationFrame(raf);
+if(on){tt.textContent='could be';var t0=null;var f=function(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),e=1-Math.pow(1-p,3);pv.textContent=Math.round(2+998*e).toLocaleString('en-US')+'%';if(p<1)raf=requestAnimationFrame(f);};raf=requestAnimationFrame(f);}
+else{tt.textContent='today, about';pv.textContent='2%';}});
+var n=r.querySelector('.note'),pb=r.querySelector('.pic'),last;if(n&&pb){var w=document.createElement('div');w.className='sx-pop';w.appendChild(n);document.body.appendChild(w);
+function op(){last=document.activeElement;n.classList.add('op');n.querySelector('.x').focus();}
+function cl(){n.classList.remove('op');if(last)last.focus();}
+pb.addEventListener('click',op);n.querySelector('.x').addEventListener('click',cl);n.addEventListener('click',function(e){if(e.target===n)cl();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('op'))cl();});}
+})();
+</script>

@@ -1,0 +1,40 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+header#header,.header-announcement-bar-wrapper,footer#footer-sections{display:none!important}
+#page{padding-top:0!important}
+.page-section:has(.sx-hero),.page-section:has(.sx-hero) .content-wrapper,.page-section:has(.sx-hero) .content,.sqs-block-code:has(.sx-hero),.sqs-block-code:has(.sx-hero) .sqs-block-content{padding:0!important;margin:0!important;min-height:0!important}
+.page-section:has(.sx-hero) .section-border,.page-section:has(.sx-hero) .section-background{top:0!important}
+#sections>.page-section:first-child:has(.sx-hero){padding-top:0!important}
+.page-section:has(.sx-hero) .fluid-engine{display:block!important;grid-template-rows:none!important;row-gap:0!important}
+.page-section:has(.sx-hero) .fe-block{grid-area:auto!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;margin:0!important}
+.page-section:has(.sx-hero) .fe-block:not(:has(.sx-hero)){display:none!important}
+.sx-hero{position:relative;width:100vw;margin-left:calc(50% - 50vw);height:100vh;min-height:620px;overflow:hidden;background:#a3000f;color:#fff;font-family:'Open Sans',Helvetica,Arial,sans-serif}
+.sx-hero .bg{position:absolute;inset:0;background:url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/sanrio-hero-wide.png') 70% 20%/cover no-repeat;animation:sxPush 9s ease-out both}
+.sx-hero .copy{position:absolute;left:13vw;top:calc(50% - 40px);transform:translateY(-50%);width:min(600px,44vw)}
+.sx-hero .logo{width:100%;max-width:440px;height:auto;display:block;margin:0 auto 18px}
+.sx-hero h1{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(34px,3.6vw,56px);line-height:1.05;letter-spacing:.01em;margin:0 0 14px;color:#fff;animation:sxRise .8s 4.1s cubic-bezier(.2,.7,.2,1) both}
+.sx-hero p{font-size:clamp(15px,1.2vw,18px);line-height:1.5;margin:0;color:rgba(255,255,255,.92);animation:sxRise .8s 4.4s cubic-bezier(.2,.7,.2,1) both}
+.sx-hero .cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font:600 11px/1 'Open Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8);animation:sxFade 1s 5s both}
+.sx-hero .cue:after{content:'';display:block;width:1px;height:34px;margin:10px auto 0;background:rgba(255,255,255,.8);animation:sxCue 1.8s 5s ease-in-out infinite}
+@keyframes sxPush{from{transform:scale(1.06)}to{transform:scale(1)}}
+@keyframes sxRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes sxFade{from{opacity:0}to{opacity:1}}
+@keyframes sxCue{0%,100%{transform:scaleY(.4);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+@media(max-width:767px){
+ .sx-hero{height:100vh;height:100svh;min-height:680px;background:#80020b}
+ .sx-hero .bg{background-image:url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/sanrio-hero-mobile.png');background-position:center bottom;background-size:100% auto;animation:none}
+ .sx-hero .copy{left:0;right:0;top:5%;transform:none;width:auto;padding:0 8vw;text-align:center}
+ .sx-hero .logo{max-width:78vw;margin:0 auto 12px}
+ .sx-hero .cue{display:none}
+}
+@media(prefers-reduced-motion:reduce){.sx-hero *{animation:none!important}}
+</style>
+<section class="sx-hero">
+ <div class="bg" role="img" aria-label="Jonathan Grey hugging Sanrio plush characters"></div>
+ <div class="copy">
+  <img class="logo" src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/sanrio-logo-white-animated.webp" alt="Sanrio" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}">
+  <h1>Your Next Creative Director</h1>
+  <p>Twenty years in licensed product, streetwear and retail. Star Wars. Starbucks. Walmart, Costco and Sam's Club. DTC brands taken to eight figures. I've made the run. I know the shortcuts.</p>
+ </div>
+ <div class="cue">Scroll</div>
+</section>

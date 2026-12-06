@@ -1,0 +1,91 @@
+<style>
+.page-section:has(.sx-end),.page-section:has(.sx-end) .content-wrapper,.page-section:has(.sx-end) .content,.sqs-block-code:has(.sx-end),.sqs-block-code:has(.sx-end) .sqs-block-content{padding:0!important;margin:0!important;min-height:0!important}
+.page-section:has(.sx-end) .fluid-engine{display:block!important;grid-template-rows:none!important;row-gap:0!important}
+.page-section:has(.sx-end) .fe-block{grid-area:auto!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;margin:0!important}
+.page-section:has(.sx-end) .fe-block:not(:has(.sx-end)){display:none!important}
+@font-face{font-family:'Boldins';src:url('https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Boldins.ttf') format('truetype');font-display:swap}
+.sx-end{position:relative;overflow:hidden;width:100vw;margin-left:calc(50% - 50vw);background:#e4002b;color:#fff;padding:120px 8vw 0;box-sizing:border-box;font-family:'Open Sans',Helvetica,Arial,sans-serif}
+.sx-end *{box-sizing:border-box}
+.sx-end:before{content:'';position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.12) 2px,transparent 2.5px) 0 0/30px 30px;pointer-events:none}
+.sx-end .in{position:relative;max-width:1240px;margin:0 auto;text-align:center}
+.sx-end .hi{display:inline-block;font-family:'Boldins',cursive;font-size:clamp(64px,7vw,110px);line-height:1;color:#ffc83d;transform:rotate(-10deg);margin:0 0 10px;clip-path:inset(-40% 100% -40% -10%);transition:clip-path 1.1s .2s cubic-bezier(.6,.1,.3,1)}
+.sx-end .hd.on .hi{clip-path:inset(-40% -10% -40% -10%)}
+.sx-end h2{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(36px,4.6vw,72px);line-height:1.08;margin:0 auto 22px;color:#fff;max-width:16ch;text-wrap:balance}
+.sx-end .lead{font-size:clamp(17px,1.5vw,21px);line-height:1.6;margin:0 auto 56px;max-width:680px;color:rgba(255,255,255,.95);text-wrap:pretty}
+.sx-end .note{position:relative;max-width:760px;margin:0 auto 60px;background:#fff;color:#231f20;border:2px solid #231f20;box-shadow:8px 8px 0 #231f20;border-radius:20px;padding:40px 44px 36px;text-align:left;transform:rotate(-1deg)}
+.sx-end .note .to{font-family:'Poppins',Helvetica,Arial,sans-serif;font-weight:800;font-size:30px;letter-spacing:-.02em;line-height:1;color:#e4002b;display:inline-block;margin:0 0 14px}
+.sx-end .note p{font-size:18px;line-height:1.7;margin:0 0 16px;text-wrap:pretty}
+.sx-end .note .sig{font:800 17px/1 'Poppins',sans-serif;margin:20px 0 0}
+.sx-end .note img{position:absolute;right:-26px;top:-38px;width:96px!important;height:auto!important;max-width:none!important;transform:rotate(12deg);filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)}
+.sx-end .cta{font:800 clamp(26px,2.6vw,38px)/1.15 'Poppins',sans-serif;letter-spacing:-.02em;margin:0 0 26px}
+.sx-end .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:0 0 90px}
+.sx-end .btns a{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border:2px solid #231f20;border-radius:999px;box-shadow:4px 4px 0 #231f20;background:#fff;color:#231f20;font:800 16px/1 'Poppins',sans-serif;text-decoration:none;transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s}
+.sx-end .btns a:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #231f20}
+.sx-end .btns a.p{background:#ffc83d}
+.sx-end .btns a{position:relative}
+.sx-end .btns .tip{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translate(-50%,6px);white-space:nowrap;background:#231f20;color:#fff;font:700 13px/1 'Open Sans',sans-serif;padding:9px 12px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.sx-end .btns .tip:after{content:'';position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:#231f20}
+.sx-end .btns a.ph:hover .tip,.sx-end .btns a.ph:focus-visible .tip,.sx-end .btns a.show .tip{opacity:1;transform:translate(-50%,0)}
+.sx-end .heads{display:flex;justify-content:center;align-items:flex-end;gap:clamp(6px,1.4vw,18px);margin:0 auto;max-width:1000px}
+.sx-end .heads img{width:clamp(48px,7vw,92px)!important;height:auto!important;max-width:none!important;display:block;transform:translateY(40%);transition:transform .6s cubic-bezier(.3,1.6,.5,1)}
+.sx-end .heads.on img{transform:translateY(14%)}
+.sx-end .heads img:hover{transform:translateY(0)!important}
+.sx-end .foot{position:relative;background:#231f20;color:rgba(255,255,255,.75);width:100vw;margin-left:calc(50% - 50vw);padding:22px 8vw;font-size:13px;letter-spacing:.04em;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sx-end .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.sx-end .rv.on{opacity:1;transform:none}
+.sx-end .note.rv.on{transform:rotate(-1deg)}
+@media(max-width:900px){
+ .sx-end{padding:80px 6vw 0}
+ .sx-end .note{padding:30px 24px 28px;margin-bottom:44px}
+ .sx-end .note p{font-size:16px}
+ .sx-end .note img{width:72px!important;right:-10px;top:-30px}
+ .sx-end .btns{flex-direction:column;align-items:stretch;max-width:320px;margin:0 auto 64px}
+ .sx-end .btns a{justify-content:center}
+ .sx-end .foot{flex-direction:column;text-align:center;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){.sx-end .rv{opacity:1;transform:none;transition:none}.sx-end .hi{clip-path:none;transition:none}.sx-end .heads img{transition:none}}
+.sx-fab{position:fixed;right:22px;bottom:22px;z-index:9990;display:flex;flex-direction:column;gap:12px;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .35s,transform .35s cubic-bezier(.3,1.4,.5,1),visibility 0s .35s}
+.sx-fab.show{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s cubic-bezier(.3,1.4,.5,1)}
+.sx-fab a{position:relative;display:block;width:62px;height:62px;filter:drop-shadow(3px 3px 0 rgba(35,31,32,.9));transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.sx-fab a:hover,.sx-fab a:focus-visible{transform:translateY(-3px) rotate(-6deg) scale(1.06);outline:none}
+.sx-fab img{width:100%!important;height:100%!important;max-width:none!important;object-fit:contain;display:block}
+.sx-fab b{position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#231f20;color:#fff;font:700 12px/1 'Open Sans',Helvetica,sans-serif;letter-spacing:.06em;padding:8px 10px;border-radius:8px;opacity:0;transition:opacity .25s;pointer-events:none}
+.sx-fab a:hover b,.sx-fab a:focus-visible b{opacity:1}
+@media(max-width:900px){.sx-fab{right:12px;bottom:14px;gap:10px}.sx-fab a{width:50px;height:50px}.sx-fab b{display:none}}
+@media(prefers-reduced-motion:reduce){.sx-fab,.sx-fab a{transition:none}}
+</style>
+<section class="sx-end"><div class="in">
+ <div class="hd rv">
+  <span class="hi">Hello!</span>
+  <h2>I'd like to join the Sanrio team.</h2>
+  <p class="lead">I want to tell the Sanrio story in North America bigger and better than anyone has told it. That's the work I want, and I would be very good at it.</p>
+ </div>
+ <div class="note rv">
+  <img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-07-chococat.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}">
+  <span class="to">Dear Hiring Team,</span>
+  <p>Thank you for taking the time to look through this page. One click on an application didn't feel like enough for a role I want this much.</p>
+  <p>And if this ever finds its way to Jill Koch: you've spent two decades turning Sanrio into a multi-platform brand in North America, and your collabs are a big reason it feels fresh to every new generation. I'd love to be the creative partner who helps you complete the Sanrio universe here.</p>
+  <p class="sig">Jonathan Grey</p>
+ </div>
+ <p class="cta rv">Let's schedule an interview.</p>
+ <div class="btns rv">
+  <a class="p em" href="mailto:jona@thepdfgroup.com?subject=Senior%20Creative%20Director">&#9993; Email me<span class="tip">Copied! jona@thepdfgroup.com</span></a>
+  <a class="ph" href="tel:+17204216493">&#9742; Call or text<span class="tip">720-421-6493</span></a>
+  <a href="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Jonathan_Grey_Sanrio_Application.pdf" target="_blank">&#9733; My resume</a>
+  <a href="https://www.linkedin.com/in/jona-grey-1844659/" target="_blank">in&nbsp; LinkedIn</a>
+ </div>
+ <div class="heads" aria-hidden="true">
+  <img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-06-pochacco.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-11-my-melody.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-10-kuromi.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-02-hello-kitty.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-03-pompompurin.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-07-chococat.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/char-12-keroppi.png" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=this.src.replace('cdn.jsdelivr.net/gh/Jona-grey/PDF-website@','raw.githubusercontent.com/Jona-grey/PDF-website/')}">
+ </div>
+</div>
+<div class="foot"><span>Jonathan Grey &middot; Irvine, CA</span><span>Happy to be in Torrance 3+ days a week</span></div>
+</section>
+<script>
+(function(){var r=document.querySelector('.sx-end');if(!r)return;
+var em=r.querySelector('.btns .em');if(em)em.addEventListener('click',function(){try{navigator.clipboard.writeText('jona@thepdfgroup.com').catch(function(){})}catch(e){}em.classList.add('show');setTimeout(function(){em.classList.remove('show')},2600);});var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.15});r.querySelectorAll('.rv,.heads').forEach(function(e){io.observe(e);});
+var f=document.createElement('div');f.className='sx-fab';f.innerHTML='<a href="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/Jonathan_Grey_Sanrio_Application.pdf" target="_blank" aria-label="My resume"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/resume.png" alt=""><b>My resume</b></a><a href="https://www.linkedin.com/in/jona-grey-1844659/" target="_blank" aria-label="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/Jona-grey/PDF-website@main/linkedin.png" alt=""><b>LinkedIn</b></a>';document.body.appendChild(f);
+var endIn=false;new IntersectionObserver(function(es){endIn=es[0].isIntersecting;tick();},{threshold:0}).observe(r);
+function tick(){f.classList.toggle('show',window.scrollY>window.innerHeight*.7&&!endIn);}
+window.addEventListener('scroll',tick,{passive:true});tick();
+})();
+</script>
